@@ -1,0 +1,5 @@
+data/
+.ipynb_checkpoints/
+__pycache__/
+mggp_naloty/
+mggp_naloty_2024/
